@@ -13,6 +13,8 @@
 
   <h3 align="center">A Movie Application</h3>
 
+</div>
+
 ## 📋 <a name="table">Table of Contents</a>
 
 1. 🤖 [Introduction](#introduction)
